@@ -1,0 +1,22 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 21px;
+    border: none;
+    background: rgba(65, 148, 189, 08);
+    transition: 0.5s ease-in;
+}
+button:hover{
+    border: 3px solid rgb(111, 111, 123);
+    font-size: 24px;
+}
+button:active{
+    background: rgba(65, 148, 189, 0.2);
+}
